@@ -28,12 +28,16 @@ Before play begins, each player secretly arranges their ships on their primary g
 
 ## **Diagram showing design structure of BattleShip:**
 
-## **Introduction:**
+To Start the Game (Pressed key) -----> Ship Location (Place ship in the place that the player want) -----> Attack your enemy (Fire the specification location) -----> Scoreboard (Player's scored) -----> Stop the game ( Might Start Again?)
+
+## **Loading Page**
 ![](https://bit.ly/2HhMHYo)
 [Reference](https://www.playstation.com/en-us/games/battleship-ps4/)
+
 ## **Main Menu:**
-![](https://bit.ly/2TSzJoY)
-[Reference](https://www.youtube.com/watch?v=OT575JAToMw)
+![](https://store-images.s-microsoft.com/image/apps.48410.68190763503362257.7b91f0f7-106b-4f3c-ad9e-a0f35fc5836b.8267c864-f58d-4484-a3bf-320d30a4e0bb?w=672&h=378&q=80&mode=letterbox&background=%23FFE4E4E4&format=jpg)
+
+[Reference](https://www.playstation.com/en-us/games/battleship-ps4/)
 
 ## **Gameplay:**
 ![](https://bit.ly/2Z9S5Yy)
@@ -48,15 +52,11 @@ Before play begins, each player secretly arranges their ships on their primary g
 ![](https://bit.ly/2Z89ReL)
 [Reference](https://www.playstation.com/en-us/games/battleship-ps4/)
 
-## **Option menu:**
-
-## **Hall of fame:**
-
-## **Defeat screen:**
-
 ## **Victory screen:**
+![](https://bit.ly/2TSzJoY)
+[Reference](https://www.youtube.com/watch?v=OT575JAToMw)
 
-## **Credit:**
+
 
 ## User Interface
 
