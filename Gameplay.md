@@ -1,12 +1,22 @@
 1. [Before the game starts](#Before-the-game-starts)
 2. [Assets](#Assets)
 
-## Before the game starts
+**Gameplay Of BattleShip**
+
+Before the game starts
 Each player must
-* secretly arranges their ships on the grid
+* secretly arranges their ships on their own grid
 * the ships can be arranged either horizontally or vertically
 * the ships can't overlap. (a ship can't occupy a given square that is occupied by another ship)
 * Different Ship have different Sizes
+
+**Class of Ship / Size**
+  1. Carrier      _5_
+  2. Battleship   _4_
+  3. Cruiser      _3_
+  4. Submarine    _3_
+  5. Destroyer    _2_
+
 (Note: there are many variations of the game, the ships' size and the number of ships allowed on the grid may be different)
 
 The game starts in a series of rounds. Each player takes a turn announcing the square they want to shot at. The opponent will announce whether or not the square is occupied by a ship.
