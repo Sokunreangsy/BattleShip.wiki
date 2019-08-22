@@ -56,7 +56,20 @@ To Start the Game (Pressed key) -----> Ship Location (Place ship in the place th
 ![](https://bit.ly/2TSzJoY)
 [Reference](https://www.youtube.com/watch?v=OT575JAToMw)
 
+### Start the Game
+Player press starts the game then choose between 2 options: player vs player mode or player vs computer mode.
 
+### Ship location
+Each player has to locate their ship on the board in the limited time duration.
+
+### Attack your enemies
+When the game starts, player 1 would do the first attack by guessing the location of the enemy's ship's location. If player 1 hit the enemy's ship, the enemy's ship will show up and will be crossed by the red cross. If not, the black dot will show up at that location. Who destroy all the enemy's ship first will be the winner.
+
+### Scoreboard
+When the game is finished, there will be a victory banner for one side, the other will be defeated. There is also the scoreboard show-up the score of each player.
+
+### Stop the Game
+Both players can select "Start again" or click "Exit" to quit the game.
 
 ## User Interface
 
