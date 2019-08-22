@@ -1,6 +1,6 @@
 Welcome to the BattleShip wiki!
 
-1. [6Before the game starts](#Before-the-game-starts)
+1. [Before the game starts](#Before-the-game-starts)
 2. [Assets](#Assets)
 
 **Gameplay Of BattleShip**
