@@ -18,11 +18,7 @@ Team member 3’s: Tien Phu Ngo 102259710
 
 Team member 4’s: Pulsokunreangsy Khut 101892729
 
-
-
-
-
-##Overview of the Gameplay
+## Overview of the Gameplay
 
 The game is played on four grids, two for each player. The grids are typically square – usually 10×10 – and the individual squares in the grid are identified by letter and number. On one grid the player arranges ships and records the shots by the opponent. On the other grid, the player records their own shots.
 
