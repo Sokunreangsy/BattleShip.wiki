@@ -1,17 +1,17 @@
-Diagram showing design structure of BattleShip:
+**Diagram showing design structure of BattleShip:**
 
-Introduction:
+**Introduction:**
 
-Main Menu:
+**Main Menu:**
 
-Gameplay:
+**Gameplay:**
 
-Option menu:
+**Option menu:**
 
-Hall of fame:
+**Hall of fame:**
 
-Defeat screen:
+**Defeat screen:**
 
-Victory screen:
+**Victory screen:**
 
-Credit:
+**Credit:**
