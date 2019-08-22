@@ -143,6 +143,14 @@ AUDIO
 
 [Sinking sound](https://elements.envato.com/sinking-ship-MNLP74H)
 
+MUSIC
+
+Menu music: this is the background music played when players on the main menu.
+
+Game music: this the music played when players playing the game.
+
+
+
 
 
 
