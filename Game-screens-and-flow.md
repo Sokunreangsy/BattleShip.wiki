@@ -5,7 +5,8 @@
 [Reference](https://www.playstation.com/en-us/games/battleship-ps4/)
 
 **Main Menu:**
-
+![](https://bit.ly/2TSzJoY)
+[Reference](https://www.youtube.com/watch?v=OT575JAToMw)
 **Gameplay:**
 
 **Option menu:**
