@@ -8,7 +8,7 @@ Welcome to the BattleShip wiki!
 6. [Assets](#Assets)
 
 
-##Gameplay Of BattleShip
+## Gameplay Of BattleShip
 
 Before the game starts
 Each player must
@@ -33,8 +33,8 @@ If one of the player's ships have been sunk, that player will lose the game. If 
 
 reference
 https://en.wikipedia.org/wiki/Battleship_(game)
-## Assets
 
+## Assets
 IMAGES
 
 Main Menu
