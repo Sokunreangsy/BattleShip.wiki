@@ -4,12 +4,11 @@ Welcome to the BattleShip wiki!
 2. Overview of the Gameplay
 3. Game Screen and Flow
 4. User Interface
-5. Gameplay 
+5. [Gameplay](#Gameplay-Of-BattleShip) 
 6. [Assets](#Assets)
-1. [Before the game starts](#Before-the-game-starts)
-2. [Assets]
 
-**Gameplay Of BattleShip**
+
+##Gameplay Of BattleShip
 
 Before the game starts
 Each player must
