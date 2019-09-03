@@ -174,15 +174,16 @@ Game music: this the music played when players playing the game.
 * **CodeConverter**: a visual studio extension that converts code from VB.NET to C# and vice versa. GitHub [Link](https://github.com/icsharpcode/CodeConverter)
 * **Developerfusion**: an online converter. [Link](https://www.developerfusion.com/tools/convert/vb-to-csharp/)
 ## Files Description
-The source codes are in **src** folder
+### Source codes
+The **source codes** are in **src** folder
 Here are the files' name and description
-*DeploymentController.vb
+* DeploymentController.vb
 
 The DeploymentController controls the players' actions during the deployment phase.
 
-*DiscoveryController.vb
+* DiscoveryController.vb
 
-The battle phase is handled by the DiscoveryController. it
+The battle phase is handled by the DiscoveryController. it handles input during the discovery phase of the game.
 * EndingGameController.vb
 
 The EndingGameController is responsible for managing the interactions at the end of a game. Draw the end of the game screen, shows the win/lose state
@@ -192,3 +193,40 @@ The GameController is responsible for controlling the game, managing user input,
 * GameLogic.vb
 
 GameLogic is responsible for loading resources and running the game.
+
+**put other files here**
+
+### Model 
+There's a folder **Model** in the **src** folder
+Code in **Model** folder
+* AIHardPlayer.vb
+
+ AIHardPlayer is a type of player. This AI will know directions of ships. When it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. If the Ship is not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
+
+* AIMediumPlayer.vb
+
+The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship. Similar to AI hard player but this AI is not as "smart" as AI hard player.
+
+* AIOption.vb
+
+enumeration for different AI levels.
+
+* AIPlayer.vb
+
+ The AIPlayer is a type of player. It can readomly deploy ships, it also has the functionality to generate coordinates and shoot at tiles. AI player is not as "smart" as AI medium player.
+
+* AttackResult.vb
+
+AttackResult gives the result after a shot has been made.
+
+* BattleShipsGame.vb
+
+The BattleShipsGame controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game. It also allows players to shoot and swap turns between player. It will also check if players are destroyed.
+
+* Direction.vb
+
+The direction the ship can be oriented. enumeration for the direction.
+
+* ISeaGrid.vb
+
+The ISeaGrid defines the read-only interface of a Grid. This allows each player to see and attack their opponent's grid. 
