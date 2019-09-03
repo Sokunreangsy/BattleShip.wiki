@@ -288,3 +288,16 @@ The values that are visible for a given tile.
 * MenuController.vb
 
 The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, the game menu and the settings menu.
+
+### This is in the Resources folder
+* Font folder
+
+This folder contains the font of the game.
+
+* Images folder
+
+This folder contains all the images of the battleship game.
+
+* Panels folder
+
+This folder contains the FileDialog of the battleship game.
