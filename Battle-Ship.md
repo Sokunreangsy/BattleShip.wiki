@@ -7,7 +7,7 @@ Welcome to the BattleShip wiki!
 5. [Gameplay](#Gameplay-Of-BattleShip) 
 6. [Assets](#Assets)
 7. [Functional Issues](#Functional-Issues)
-8. [Useful tools] (#Useful tools)
+8. [Useful tools] (#Useful-tools)
 9. [Files Description](#Files-Description)
 
 ## Team and Title Details
