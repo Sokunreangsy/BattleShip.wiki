@@ -7,7 +7,8 @@ Welcome to the BattleShip wiki!
 5. [Gameplay](#Gameplay-Of-BattleShip) 
 6. [Assets](#Assets)
 7. [Functional Issues](#Functional-Issues)
-8. [Files Description](#Files-Description)
+8. [Useful tools] (#Useful tools)
+9. [Files Description](#Files-Description)
 
 ## Team and Title Details
 **Title of the game: Battle Ship**
@@ -168,6 +169,7 @@ Game music: this the music played when players playing the game.
 ## Functional Issues
 
 
+## Useful tools
 
 ## Files Description
 
