@@ -174,5 +174,21 @@ Game music: this the music played when players playing the game.
 * **CodeConverter**: a visual studio extension that converts code from VB.NET to C# and vice versa. GitHub [Link](https://github.com/icsharpcode/CodeConverter)
 * **Developerfusion**: an online converter. [Link](https://www.developerfusion.com/tools/convert/vb-to-csharp/)
 ## Files Description
+The source codes are in **src** folder
+Here are the files' name and description
+*DeploymentController.vb
 
+The DeploymentController controls the players' actions during the deployment phase.
 
+*DiscoveryController.vb
+
+The battle phase is handled by the DiscoveryController. it
+* EndingGameController.vb
+
+The EndingGameController is responsible for managing the interactions at the end of a game. Draw the end of the game screen, shows the win/lose state
+* GameController.vb
+
+The GameController is responsible for controlling the game, managing user input, and displaying the current state of the game.
+* GameLogic.vb
+
+GameLogic is responsible for loading resources and running the game.
