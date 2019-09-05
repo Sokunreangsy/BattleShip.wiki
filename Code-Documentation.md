@@ -6,13 +6,13 @@ In the src file, it contains all the source code the Battleships Game. In this f
 - DiscoveryController class: Handling the battle phase.
 - EndingGameController class: Responsible for managing the interaction at the end of the game.
 - GameController class: Responsible for controlling the game, managing user input, and displaying the current state of the game.
-- GameLogic class: Execution class for the display and music logic of the Battleships Game.
+- GameLogic class: Execution class for the display and music logic of the Battleships game.
 - GameResources class: Declaration class for the display, source files (such as images, music, background, messages) taken from Resources folder
 
 - GameState class: Represent the state of the Battleships gameplay. This class is used to control the actions and view displayed to the player.
 - HighScoreController class: Controls displaying and collecting high score data.
 - MenuController class: Handles the drawing and user interactions from the menus in the game. Include the main menu, game menu and settings menu.
-- UtilityFunctions class: Class to include number of utility methods for drawing and interacting with the MOUSE pointer.
+- UtilityFunctions class: Class to include a number of utility methods for drawing and interacting with the MOUSE pointer.
 
 
 In the src folder, there is another Model folder, which contains such classes:
@@ -26,7 +26,7 @@ In the src folder, there is another Model folder, which contains such classes:
 - BattleShipsGame: The BattleShipsGame controls a big part of the game. It will add the two players to the game and make sure that both players ships are all deployed before starting the game. It also allows players to shoot and swap turns between player. It will also check if players are destroyed.
 - Direction: The direction the ship can be oriented.
 - ISeaGrid: Defines the read-only interface of a Grid. This allows each player to see and attack their opponent&#39;s grid.
-- Player: Player has its \_PlayerGrid, and can see an \_EnemyGrid, it can also check if all ships are deployed and if all ships are destroyed. A Player can also attach.
+- Player: Player has its \_PlayerGrid, and can see a \_EnemyGrid, it can also check if all ships are deployed and if all ships are destroyed. A Player can also attach.
 - ResultOfAttack: The result of an attack.
 - SeaGrid: The SeaGrid is the grid upon which the ships are deployed. The grid is viewable via the ISeaGrid interface as a read-only grid. This can be used in conjuncture with the SeaGridAdapter to mask the position of the ships.
 - SeaGridAdapter: The SeaGridAdapter allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
