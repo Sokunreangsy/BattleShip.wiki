@@ -5,3 +5,4 @@ Functional Issues
 * When the button to complete the placement is clicked, the tugboat gets placed in a certain location.
 * The Victory/Defeat screens sometimes does not appear correctly
 * The difficulty levels of gameplay is not working
+* high scores don't save. high scores reset when the game is closed.
