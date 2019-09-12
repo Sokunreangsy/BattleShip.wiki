@@ -1,10 +1,10 @@
 # [C Sharp Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
 
-Naming Conventions
+# Naming Conventions
 * Use namespace qualifications.
 * Qualified names can be broken after a dot (.) if they are too long for a single line.
 
-Layout Conventions
+# Layout Conventions
 * Use the default Code Editor settings (smart indenting, four-character indents, tabs saved as spaces).
 * Write only one statement per line.
 * Write only one declaration per line.
