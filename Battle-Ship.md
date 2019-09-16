@@ -9,7 +9,7 @@ Welcome to the BattleShip wiki!
 7. [Functional Issues](#Functional-Issues)
 8. [Useful tools](#Useful-tools)
 9. [Files Description](#Files-Description)
-
+10. [Extended Features](#Extended-Features)
 ## Team and Title Details
 **Title of the game: Battle Ship**
 
@@ -168,6 +168,12 @@ Game music: this the music played when players playing the game.
 
 ## Functional Issues
 
+* When Players place the ships, the ships are not placed on the clicked tile. it is placed below the clicked tile.
+* There is an issue about the rotation for the ships.
+* When the button to complete the placement is clicked, the tugboat gets placed in a certain location.
+* The Victory/Defeat screens sometimes does not appear correctly
+* The difficulty levels of gameplay is not working
+* high scores don't save. high scores reset when the game is closed.
 
 ## Useful tools
 ### Tools that can be used
@@ -316,3 +322,10 @@ _Description_: This folder contains all the images of the battleship game.
 * Panels folder
 
 _Description_: This folder contains the FileDialog of the battleship game.
+
+## Extended Features 
+
+* add cheat code for the player (Vincent)
+* leaderboard at the end of the game (Tien)
+* player can enter a unique name when the player wins (Thanh)
+* player gain point when they a target, the point will be displayed (Reangsy
