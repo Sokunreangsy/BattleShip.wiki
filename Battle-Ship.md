@@ -171,7 +171,7 @@ Game music: this the music played when players playing the game.
 * When Players place the ships, the ships are not placed on the clicked tile. it is placed below the clicked tile. (fixed)
 * There is an issue about the rotation for the ships. (fixed)
 * high scores don't save. high scores reset when the game is closed. (fixed)
-
+* the victory/defeat screen sometimes don't appear correctly. 
 ## Useful tools
 ### Tools that can be used
 * **CodeConverter**: a visual studio extension that converts code from VB.NET to C# and vice versa. GitHub [Link](https://github.com/icsharpcode/CodeConverter)
