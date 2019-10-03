@@ -170,9 +170,7 @@ Game music: this the music played when players playing the game.
 
 * When Players place the ships, the ships are not placed on the clicked tile. it is placed below the clicked tile. (fixed)
 * There is an issue about the rotation for the ships. (fixed)
-* When the button to complete the placement is clicked, the tugboat gets placed in a certain location.
-* The Victory/Defeat screens sometimes does not appear correctly
-* The difficulty levels of gameplay is not working 
+* The difficulty levels of gameplay are not working.
 * high scores don't save. high scores reset when the game is closed. 
 
 ## Useful tools
