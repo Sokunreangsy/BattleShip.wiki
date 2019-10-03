@@ -168,12 +168,12 @@ Game music: this the music played when players playing the game.
 
 ## Functional Issues
 
-* When Players place the ships, the ships are not placed on the clicked tile. it is placed below the clicked tile.
-* There is an issue about the rotation for the ships.
+* When Players place the ships, the ships are not placed on the clicked tile. it is placed below the clicked tile. (fixed)
+* There is an issue about the rotation for the ships. (fixed)
 * When the button to complete the placement is clicked, the tugboat gets placed in a certain location.
 * The Victory/Defeat screens sometimes does not appear correctly
-* The difficulty levels of gameplay is not working
-* high scores don't save. high scores reset when the game is closed.
+* The difficulty levels of gameplay is not working 
+* high scores don't save. high scores reset when the game is closed. 
 
 ## Useful tools
 ### Tools that can be used
@@ -325,7 +325,11 @@ _Description_: This folder contains the FileDialog of the battleship game.
 
 ## Extended Features 
 
+Possible extended features 
 * add cheat code for the player (Vincent)
 * leaderboard at the end of the game (Tien)
 * player can enter a unique name when the player wins (Thanh)
-* player gain point when they a target, the point will be displayed (Reangsy
+* player gain point when they a target, the point will be displayed (Reangsy) (Not applicable)
+* a back button is added in the deployment (Reangsy)
+
+Updated: 3/10/2019
