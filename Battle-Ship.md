@@ -10,6 +10,7 @@ Welcome to the BattleShip wiki!
 8. [Useful tools](#Useful-tools)
 9. [Files Description](#Files-Description)
 10. [Extended Features](#Extended-Features)
+11. [Unit Testing](#Unit-Testing)
 ## Team and Title Details
 **Title of the game: Battle Ship**
 
@@ -329,4 +330,20 @@ Possible extended features
 * player gain point when they a target, the point will be displayed (Reangsy) (Not applicable)
 * a back button is added in the deployment (Reangsy)
 
-Updated: 3/10/2019
+## Unit Testing
+
+### **AttackResult.cs**
+
+* ShipPropertyFunction (validated)
+* ToStringFunction     (validated)
+
+### **Ship.cs**
+
+* AddTileFunction       (validated)
+* RemoveTileFunction    (validated)
+
+### **Tile.cs**
+
+* ClearShipFunction     (validated)
+
+Updated: 8/10/2019
