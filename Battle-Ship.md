@@ -325,7 +325,7 @@ _Description_: This folder contains the FileDialog of the battleship game.
 
 Possible extended features 
 * add cheat code for the player (Vincent)
-* leaderboard at the end of the game (Tien)
+* users will get maximum score if users save their name as "Phu" after winning (Tien)
 * player can enter a unique name when the player wins (Thanh)
 * player gain point when they a target, the point will be displayed (Reangsy) (Not applicable)
 * a back button is added in the deployment (Reangsy)
