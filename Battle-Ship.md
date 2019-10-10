@@ -341,9 +341,18 @@ Possible extended features
 
 * AddTileFunction       (validated)
 * RemoveTileFunction    (validated)
+* HitFunction           (validated)
 
 ### **Tile.cs**
 
 * ClearShipFunction     (validated)
 
-Updated: 8/10/2019
+### **BattleShipGame.cs**
+
+* AdddeployedplayerFunction (validated)
+
+### **SeaGrid.cs**
+
+* AlldeployedProperty   (validated)
+
+Updated: 10/10/2019
